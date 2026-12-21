@@ -1,8 +1,10 @@
 <p align="center"><img src="assets/banner.png" alt="Drones over the Andes" width="100%"></p>
 
+<h1 align="center">Alberto Quiñones</h1>
+
 <p align="center">
 <b>Drones (UAV) · Embedded systems · Sensors</b><br>
-<a href="https://alberto-quinones.github.io">Website</a> / <a href="https://doi.org/10.1109/MAES.2025.3572676">IEEE article</a><br>
+<a href="https://alberto-quinones.github.io">Website</a> / <a href="#publications">Publications</a><br>
 Cusco, Peru
 </p>
 
@@ -21,9 +23,12 @@ Cusco, Peru
 - **Control and estimation:** `EKF` `sensor fusion` `MATLAB / Simulink` `Python`
 - **Design:** `SolidWorks` `LTspice` `Proteus` `SysML`
 
-### Publications and awards
+### Publications
 
 - [Distributed Sensing Technology for AESS Student Branch Chapters](https://doi.org/10.1109/MAES.2025.3572676) `2025` — First author, *IEEE Aerospace and Electronic Systems Magazine*.
+
+### Awards
+
 - ISIF scholarship for Latin America `2025` — FUSION 2025, Rio de Janeiro.
 - DSTEI winning project `2023` — IEEE AESS, funded for three consecutive years.
 
@@ -33,3 +38,5 @@ Cusco, Peru
 Soy egresado de Ingeniería Electrónica de la UNSAAC (Cusco, Perú). Desarrollo drones, sistemas embebidos y redes de sensores. Dirigí un proyecto de enjambre de drones para monitorear incendios forestales, financiado por IEEE AESS y publicado en IEEE AESS Magazine. Busco oportunidades de trabajo, posgrado e investigación.
 
 </details>
+
+<p align="center"><sub>Alberto Arturo Quiñones Pacco · Alberto Quinones · UNSAAC · IEEE AESS · Cusco, Peru</sub></p>
