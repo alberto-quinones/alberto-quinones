@@ -15,12 +15,14 @@ Cusco, Peru
 | <img src="assets/enjambre.png" width="44" alt=""> | [**Wildfire drone swarm**](https://github.com/alberto-quinones/enjambre-drones-incendios) | Distributed sensing with drones and a base station. Funded by IEEE AESS. |
 | <img src="assets/seguimiento.png" width="44" alt=""> | [**Person-tracking drone**](https://github.com/alberto-quinones/dron-seguimiento-personas) | A drone that follows people, with its own ground station. |
 | <img src="assets/giroscopio.png" width="44" alt=""> | [**3-DOF gyroscope control**](https://github.com/alberto-quinones/giroscopio-3gdl) | Undergraduate thesis on real-time attitude control. |
+| <img src="assets/kausgps.png" width="44" alt=""> | [**KAUS GPS**](https://github.com/alberto-quinones/kaus-gps-showcase) | Android app that maps radio signals in 3D without GPS. |
 
 ### Built with
 
 - **Drones:** `Jetson Orin NX` `LoRa` `flight controllers`
 - **Embedded:** `ESP32` `FreeRTOS` `Raspberry Pi` `Arduino`
 - **Control and estimation:** `EKF` `sensor fusion` `MATLAB / Simulink` `Python`
+- **Mobile:** `Android` `Kotlin`
 - **Design:** `SolidWorks` `LTspice` `Proteus` `SysML`
 
 ### Publications
