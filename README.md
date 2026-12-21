@@ -1,0 +1,35 @@
+<p align="center"><img src="assets/banner.png" alt="Drones over the Andes" width="100%"></p>
+
+<p align="center">
+<b>Drones (UAV) · Embedded systems · Sensors</b><br>
+<a href="https://quino98160901-byte.github.io">Website</a> / <a href="https://doi.org/10.1109/MAES.2025.3572676">IEEE article</a><br>
+Cusco, Peru
+</p>
+
+### Projects
+
+|  | Project | About |
+| :---: | --- | --- |
+| <img src="assets/enjambre.png" width="44" alt=""> | [**Wildfire drone swarm**](https://github.com/quino98160901-byte/enjambre-drones-incendios) | Distributed sensing with drones and a base station. Funded by IEEE AESS. |
+| <img src="assets/seguimiento.png" width="44" alt=""> | [**Person-tracking drone**](https://github.com/quino98160901-byte/dron-seguimiento-personas) | A drone that follows people, with its own ground station. |
+| <img src="assets/giroscopio.png" width="44" alt=""> | [**3-DOF gyroscope control**](https://github.com/quino98160901-byte/giroscopio-3gdl) | Undergraduate thesis on real-time attitude control. |
+
+### Built with
+
+- **Drones:** `Jetson Orin NX` `LoRa` `flight controllers`
+- **Embedded:** `ESP32` `FreeRTOS` `Raspberry Pi` `Arduino`
+- **Control and estimation:** `EKF` `sensor fusion` `MATLAB / Simulink` `Python`
+- **Design:** `SolidWorks` `LTspice` `Proteus` `SysML`
+
+### Publications and awards
+
+- [Distributed Sensing Technology for AESS Student Branch Chapters](https://doi.org/10.1109/MAES.2025.3572676) `2025` — First author, *IEEE Aerospace and Electronic Systems Magazine*.
+- ISIF scholarship for Latin America `2025` — FUSION 2025, Rio de Janeiro.
+- DSTEI winning project `2023` — IEEE AESS, funded for three consecutive years.
+
+<details>
+<summary><b>En español</b></summary>
+
+Soy egresado de Ingeniería Electrónica de la UNSAAC (Cusco, Perú). Desarrollo drones, sistemas embebidos y redes de sensores. Dirigí un proyecto de enjambre de drones para monitorear incendios forestales, financiado por IEEE AESS y publicado en IEEE AESS Magazine. Busco oportunidades de trabajo, posgrado e investigación.
+
+</details>
