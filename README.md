@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Drones over the Andes" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Drone swarm over the Andes, 3D illustration" width="100%"></p>
 
 <h1 align="center">Alberto Quiñones</h1>
 
@@ -10,12 +10,16 @@ Cusco, Peru
 
 ### Projects
 
+<!-- projects:start -->
+
 |  | Project | About |
 | :---: | --- | --- |
-| <img src="assets/enjambre.png" width="44" alt=""> | [**Wildfire drone swarm**](https://github.com/alberto-quinones/enjambre-drones-incendios) | Distributed sensing with drones and a base station. Funded by IEEE AESS. |
-| <img src="assets/seguimiento.png" width="44" alt=""> | [**Person-tracking drone**](https://github.com/alberto-quinones/dron-seguimiento-personas) | A drone that follows people, with its own ground station. |
-| <img src="assets/giroscopio.png" width="44" alt=""> | [**3-DOF gyroscope control**](https://github.com/alberto-quinones/giroscopio-3gdl) | Undergraduate thesis on real-time attitude control. |
-| <img src="assets/kausgps.png" width="44" alt=""> | [**KAUS GPS**](https://github.com/alberto-quinones/kaus-gps-showcase) | Android app that maps radio signals in 3D without GPS. |
+| <img src="assets/v2-tracking.png" width="56" alt=""> | [**KAUS Tracking**](https://github.com/alberto-quinones/KAUS-Tracking) | A drone that follows people, with its own ground station. |
+| <img src="assets/v2-gps.png" width="56" alt=""> | [**KAUS GPS**](https://github.com/alberto-quinones/KAUS-GPS-Showcase) | Android app that maps radio signals in 3D without GPS. |
+| <img src="assets/v2-swarm.png" width="56" alt=""> | [**Wildfire Swarm**](https://github.com/alberto-quinones/Wildfire-Swarm) | Drones with distributed sensing for wildfire detection. Funded by IEEE AESS. |
+| <img src="assets/v2-gyro.png" width="56" alt=""> | [**3-DOF Gyroscope**](https://github.com/alberto-quinones/Gyroscope-3DOF) | Undergraduate thesis on real-time attitude control. |
+
+<!-- projects:end -->
 
 ### Built with
 
@@ -34,11 +38,4 @@ Cusco, Peru
 - ISIF scholarship for Latin America `2025` — FUSION 2025, Rio de Janeiro.
 - DSTEI winning project `2023` — IEEE AESS, funded for three consecutive years.
 
-<details>
-<summary><b>En español</b></summary>
-
-Soy egresado de Ingeniería Electrónica de la UNSAAC (Cusco, Perú). Desarrollo drones, sistemas embebidos y redes de sensores. Dirigí un proyecto de enjambre de drones para monitorear incendios forestales, financiado por IEEE AESS y publicado en IEEE AESS Magazine. Busco oportunidades de trabajo, posgrado e investigación.
-
-</details>
-
-<p align="center"><sub>Alberto Arturo Quiñones Pacco · Alberto Quinones · UNSAAC · IEEE AESS · Cusco, Peru</sub></p>
+<p align="center"><sub>Alberto Arturo Quiñones Pacco · Alberto Quinones · UNSAAC · IEEE AESS · KAUS Aerial Systems Engineering · Cusco, Peru</sub></p>
